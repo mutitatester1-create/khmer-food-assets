@@ -95416,7 +95416,7 @@ r=A.CV(new A.av4(this,a),!1,null,t.z)
 r=A.cB(s,!1).hT(r)
 s=r}return s},
 akx(a){var s,r,q,p,o,n,m,l=this,k=null,j=l.a.c.ay.length,i=l.gQH(),h=t.w,g=A.aT(a,B.bQ,h).w,f=i*0.56,e=Math.min(A.aT(a,B.bQ,h).w.a.a-40,i*1.45)
-h=g.a.a>=780||j<2?B.x:B.cv
+h=g.a.a>=600||j<2?B.x:B.cv
 g=j>1
 s=g?e*0.8:e
 r=l.a
